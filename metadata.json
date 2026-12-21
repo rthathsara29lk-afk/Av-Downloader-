@@ -1,0 +1,6 @@
+{
+  "name": "AV DOWNLOADER",
+  "description": "Neon-styled YouTube, Facebook, and TikTok online video player and media downloader by Avoxx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
